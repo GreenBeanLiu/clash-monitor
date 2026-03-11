@@ -1,0 +1,20 @@
+clash:
+  api_url: "http://127.0.0.1:9090"
+  secret: ""  # 无需 Secret
+  proxy_group: "🚀 节点选择"  # 主代理组
+
+monitor:
+  check_interval: 30  # 检测间隔（秒）
+  timeout: 10  # 请求超时时间（秒）
+  cooldown: 60  # 切换冷却时间（秒）
+
+test_urls:
+  - "https://discord.com/api/v10/gateway"
+  - "https://www.google.com/generate_204"
+  - "https://1.1.1.1"
+
+logging:
+  level: "INFO"
+  file: "logs/monitor.log"
+  max_size: 10485760  # 10MB
+  backup_count: 5
